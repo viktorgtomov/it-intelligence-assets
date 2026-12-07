@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "display_px": 30,
+  "source_px": 64,
+  "color": "#5eead4",
+  "icons": {
+    "newspaper": "icons/v1/newspaper.png",
+    "cpu": "icons/v1/cpu.png",
+    "server-crash": "icons/v1/server-crash.png",
+    "shield-alert": "icons/v1/shield-alert.png",
+    "briefcase-business": "icons/v1/briefcase-business.png",
+    "landmark": "icons/v1/landmark.png",
+    "radar": "icons/v1/radar.png",
+    "clipboard-check": "icons/v1/clipboard-check.png"
+  }
+}
