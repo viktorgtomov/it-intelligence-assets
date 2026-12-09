@@ -1,0 +1,175 @@
+{
+  "date": "Synthetic test",
+  "sections": [
+    {
+      "heading": "Executive summary",
+      "stories": [
+        {
+          "title": "Synthetic example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Illustrative only; not news."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Technology developments",
+      "stories": [
+        {
+          "title": "Synthetic example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Illustrative only; not news."
+            }
+          ],
+          "source_ids": [
+            "S1"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Critical infrastructure & technology disruptions",
+      "stories": [
+        {
+          "title": "Synthetic example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Illustrative only; not news."
+            },
+            {
+              "type": "chart",
+              "label": "Recovery",
+              "rows": [
+                {
+                  "label": "Day 1",
+                  "value": "2/4",
+                  "percent": 50
+                }
+              ]
+            },
+            {
+              "type": "kpi",
+              "value": "50%"
+            },
+            {
+              "type": "diagram",
+              "rows": [
+                [
+                  {
+                    "text": "Affected",
+                    "tone": "impact"
+                  }
+                ],
+                [
+                  {
+                    "text": "Example downstream",
+                    "tone": "unknown"
+                  }
+                ]
+              ],
+              "caption": "Illustrative only"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Incidents & cybersecurity",
+      "stories": [
+        {
+          "title": "Synthetic example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Illustrative only; not news."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What matters for enterprise I&T",
+      "stories": [
+        {
+          "title": "Practical Actions for Revenue Operations",
+          "tone": "revenue",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Synthetic action"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Practical Actions for Cybersecurity",
+          "tone": "neutral",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Synthetic action"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "EU & Netherlands relevance",
+      "stories": [
+        {
+          "title": "Synthetic example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Illustrative only; not news."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Watch next",
+      "stories": [
+        {
+          "title": "Synthetic example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Illustrative only; not news."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Editorial verification note",
+      "stories": [
+        {
+          "title": "Synthetic example",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Illustrative only; not news."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Example source",
+      "url": "https://example.com/"
+    }
+  ]
+}
